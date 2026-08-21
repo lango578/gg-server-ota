@@ -1,0 +1,5 @@
+{
+  "version": "1.2.0",
+  "notes": "v1.2.0 修复：公开申诉(client_id 为空)审核通过后 unban 动作广播给所有插件，保证误封申诉能自动解除禁言",
+  "zip_url": "https://github.com/lango578/gg-server-ota/releases/latest/download/gg_server.zip"
+}
